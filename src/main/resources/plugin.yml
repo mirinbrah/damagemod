@@ -1,0 +1,10 @@
+name: DamageMod
+version: '1.0'
+main: player.damagemod.DamageMod
+api-version: '1.21'
+commands:
+  givedark:
+    permission: damage.give
+permissions:
+  damage.give:
+    default: op
